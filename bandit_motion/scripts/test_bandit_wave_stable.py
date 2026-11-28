@@ -1,4 +1,4 @@
-"""Experiment 002: RP1 pretrained wave on Bandit standalone MuJoCo model.
+"""Epoch 002: RP1 pretrained wave on Bandit standalone MuJoCo model.
 
 - Physics-based joint simulation with the standalone Bandit 24-DoF MJCF.
 - A kinematically fixed free base (diagnostic only; NOT autonomous balance).

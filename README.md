@@ -52,7 +52,8 @@ The repository includes Bandit's standalone MJCF, robot assets, motion policies,
 
 ### 2. Install Dependencies
 
-Python 3.12 is recommended.
+**Python 3.12 is the tested configuration** for Bandit's MuJoCo simulation and ONNX motion policies. Use a dedicated virtual environment to ensure that the Python interpreter running the scripts has the dependencies installed. This is particularly important on Windows systems with multiple Python installations. Python 3.12 is recommended.
+
 
 Create a virtual environment:
 

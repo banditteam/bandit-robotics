@@ -4,7 +4,6 @@ Run from Bandit_Motion:
     python scripts/test_bandit_walk_v2.py --vx 0.40 --duration 8
 
 Exploratory sim2sim test, NOT validated autonomous locomotion or hardware control.
-Does not edit the existing wave demos, original RP1 runner, or Bandit MJCF.
 """
 from __future__ import annotations
 

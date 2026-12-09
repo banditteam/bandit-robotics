@@ -1,4 +1,4 @@
-"""Static, offline repo validation: safe paths, meshes and files."""
+"""Static, offline repo validation: safe paths, meshes and files. For testing"""
 from pathlib import Path
 import re
 import xml.etree.ElementTree as ET

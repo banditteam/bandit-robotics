@@ -3,7 +3,7 @@ import math
 """Bandit RP1 custom upper body: supported expressive wave.
 
 Development mode: a MuJoCo weld anchors the robot base in place, so this
-is NOT autonomous balance. Limb joints run under physics with PD motor torques.
+is NOT autonomous balance, you can check several ONNX recording with balance in bandit-motion/scripts. Limb joints run under physics with PD motor torques.
 The original RP1 XML and the pretrained policy are not modified.
 
 Save in RP1_Bandit_Robot/bandit_tools and run:

@@ -16,8 +16,8 @@ import numpy as np
 import onnxruntime as ort
 
 HERE = Path(__file__).resolve()
-WORK = HERE.parents[1]
-PACK = HERE.parents[2]
+WORK = HERE.parents[3] / 'bandit_motion'
+PACK = HERE.parents[3]
 BANDIT_XML = WORK.parent / 'bandit_description' / 'mjcf' / 'bandit.xml'
 POLICY = WORK / 'assets' / 'standing' / 'policy_wave.onnx'
 MOTION = WORK / 'assets' / 'standing' / 'wave.npz'
@@ -68,13 +68,13 @@ def main():
 
     # Ontos Sense: read-only monitoring.
     import atexit
-    from sense_wave_observer_fault import SenseWaveObserver
+    from sense_wave_observer import SenseWaveObserver
 
     report_path = (
-        HERE.parents[2]
+        HERE.parents[3]
         / "examples"
         / "ontos_sense"
-        / "wave-sense-fault-report.json"
+        / "wave-sense-report.json"
     )
 
     sense_monitor = SenseWaveObserver(model, report_path)

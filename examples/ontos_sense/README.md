@@ -79,6 +79,7 @@ Recorded result:
 - WAVE at approximately 3.1 seconds
 
 The pose hold was also observed in the MuJoCo viewer.
+<img width="1044" height="596" alt="image" src="https://github.com/user-attachments/assets/7cfd9767-1833-43f1-9363-e7ce82ae9854" />
 
 ## Requirements
 

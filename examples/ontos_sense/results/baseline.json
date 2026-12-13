@@ -1,0 +1,21 @@
+{
+    "robot":  "BANDIT",
+    "integration":  "Ontos Sense + MuJoCo",
+    "timestamp":  "2026-12-10T13:12:21.345967+00:00",
+    "model":  "bandit_description/mjcf/bandit.xml",
+    "measurements":  {
+                         "joints_total":  25,
+                         "limited_joints_checked":  24,
+                         "state_finite":  true,
+                         "max_limit_violation":  0.0,
+                         "violations":  [
+
+                                        ]
+                     },
+    "sense":  {
+                  "capability":  "simulation.joints_valid",
+                  "initial_status":  "AVAILABLE",
+                  "injected_fault_status":  "UNAVAILABLE"
+              },
+    "notes":  "Read-only initial-state evaluation. Injected fault applies only to Sense telemetry. Not a validated robot safety or motion test."
+}

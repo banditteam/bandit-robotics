@@ -1,0 +1,2027 @@
+{
+    "robot":  "BANDIT",
+    "experiment":  "Ontos Sense live fault and recovery",
+    "recorded_at":  "2026-12-10T15:00:19.716915+00:00",
+    "controller":  "ONNX supported-base wave",
+    "model_joints_checked":  24,
+    "capability":  "simulation.joints_valid",
+    "fault":  {
+                  "type":  "synthetic_telemetry_override",
+                  "start_seconds":  1.5,
+                  "end_seconds":  2.0,
+                  "injected_violation_rad":  0.05,
+                  "affects_robot_physics":  false
+              },
+    "sample_count":  248,
+    "status_counts":  {
+                          "AVAILABLE":  223,
+                          "UNAVAILABLE":  25
+                      },
+    "transitions":  [
+                        {
+                            "simulation_time":  0.004,
+                            "from":  null,
+                            "to":  "AVAILABLE",
+                            "synthetic_fault":  false
+                        },
+                        {
+                            "simulation_time":  1.504,
+                            "from":  "AVAILABLE",
+                            "to":  "UNAVAILABLE",
+                            "synthetic_fault":  true
+                        },
+                        {
+                            "simulation_time":  2.004,
+                            "from":  "UNAVAILABLE",
+                            "to":  "AVAILABLE",
+                            "synthetic_fault":  false
+                        }
+                    ],
+    "samples":  [
+                    {
+                        "simulation_time":  0.004,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.024,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.044,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.064,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.084,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.104,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.124,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.144,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.164,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.184,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.204,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.224,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.244,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.264,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.284,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.304,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.324,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.344,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.364,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.384,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.404,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.424,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.444,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.464,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.484,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.504,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.524,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.544,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.564,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.584,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.604,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.624,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.644,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.664,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.684,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.704,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.724,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.744,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.764,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.784,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.804,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.824,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.844,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.864,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.884,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.904,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.924,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.944,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.964,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  0.984,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.004,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.024,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.044,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.064,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.084,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.104,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.124,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.144,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.164,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.184,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.204,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.224,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.244,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.264,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.284,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.304,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.324,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.344,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.364,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.384,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.404,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.424,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.444,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.464,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.484,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.504,
+                        "status":  "UNAVAILABLE",
+                        "fault_injected":  true,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.05,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.524,
+                        "status":  "UNAVAILABLE",
+                        "fault_injected":  true,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.05,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.544,
+                        "status":  "UNAVAILABLE",
+                        "fault_injected":  true,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.05,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.564,
+                        "status":  "UNAVAILABLE",
+                        "fault_injected":  true,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.05,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.584,
+                        "status":  "UNAVAILABLE",
+                        "fault_injected":  true,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.05,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.604,
+                        "status":  "UNAVAILABLE",
+                        "fault_injected":  true,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.05,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.624,
+                        "status":  "UNAVAILABLE",
+                        "fault_injected":  true,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.05,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.644,
+                        "status":  "UNAVAILABLE",
+                        "fault_injected":  true,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.05,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.664,
+                        "status":  "UNAVAILABLE",
+                        "fault_injected":  true,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.05,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.684,
+                        "status":  "UNAVAILABLE",
+                        "fault_injected":  true,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.05,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.704,
+                        "status":  "UNAVAILABLE",
+                        "fault_injected":  true,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.05,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.724,
+                        "status":  "UNAVAILABLE",
+                        "fault_injected":  true,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.05,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.744,
+                        "status":  "UNAVAILABLE",
+                        "fault_injected":  true,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.05,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.764,
+                        "status":  "UNAVAILABLE",
+                        "fault_injected":  true,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.05,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.784,
+                        "status":  "UNAVAILABLE",
+                        "fault_injected":  true,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.05,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.804,
+                        "status":  "UNAVAILABLE",
+                        "fault_injected":  true,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.05,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.824,
+                        "status":  "UNAVAILABLE",
+                        "fault_injected":  true,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.05,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.844,
+                        "status":  "UNAVAILABLE",
+                        "fault_injected":  true,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.05,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.864,
+                        "status":  "UNAVAILABLE",
+                        "fault_injected":  true,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.05,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.884,
+                        "status":  "UNAVAILABLE",
+                        "fault_injected":  true,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.05,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.904,
+                        "status":  "UNAVAILABLE",
+                        "fault_injected":  true,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.05,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.924,
+                        "status":  "UNAVAILABLE",
+                        "fault_injected":  true,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.05,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.944,
+                        "status":  "UNAVAILABLE",
+                        "fault_injected":  true,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.05,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.964,
+                        "status":  "UNAVAILABLE",
+                        "fault_injected":  true,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.05,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  1.984,
+                        "status":  "UNAVAILABLE",
+                        "fault_injected":  true,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.05,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.004,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.024,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.044,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.064,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.084,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.104,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.124,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.144,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.164,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.184,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.204,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.224,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.244,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.264,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.284,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.304,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.324,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.344,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.364,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.384,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.404,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.424,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.444,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.464,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.484,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.504,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.524,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.544,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.564,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.584,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.604,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.624,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.644,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.664,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.684,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.704,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.724,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.744,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.764,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.784,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.804,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.824,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.844,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.864,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.884,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.904,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.924,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.944,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.964,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  2.984,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.004,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.024,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.044,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.064,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.084,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.104,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.124,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.144,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.164,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.184,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.204,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.224,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.244,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.264,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.284,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.304,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.324,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.344,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.364,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.384,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.404,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.424,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.444,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.464,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.484,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.504,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.524,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.544,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.564,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.584,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.604,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.624,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.644,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.664,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.684,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.704,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.724,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.744,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.764,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.784,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.804,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.824,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.844,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.864,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.884,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.904,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.924,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.944,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.964,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  3.984,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.004,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.024,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.044,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.064,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.084,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.104,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.124,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.144,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.164,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.184,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.204,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.224,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.244,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.264,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.284,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.304,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.324,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.344,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.364,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.384,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.404,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.424,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.444,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.464,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.484,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.504,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.524,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.544,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.564,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.584,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.604,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.624,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.644,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.664,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.684,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.704,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.724,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.744,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.764,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.784,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.804,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.824,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.844,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.864,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.884,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.904,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.924,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    },
+                    {
+                        "simulation_time":  4.944,
+                        "status":  "AVAILABLE",
+                        "fault_injected":  false,
+                        "actual_limit_violation":  0.0,
+                        "observed_limit_violation":  0.0,
+                        "state_finite":  true
+                    }
+                ],
+    "limitations":  "Synthetic telemetry fault only. Sense detects capability unavailability and restoration; it does not stop, repair or balance the robot."
+}

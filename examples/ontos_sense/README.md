@@ -1,3 +1,5 @@
+<img width="1908" height="825" alt="image" src="https://github.com/user-attachments/assets/2ff9a21f-8ede-487e-b2dd-cfda258494cd" />
+
 # Bandit × Ontos Sense
 
 **Capability-state monitoring and Sense-informed motion control for Bandit's MuJoCo simulation.**

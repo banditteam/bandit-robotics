@@ -1,3 +1,6 @@
+<img width="1918" height="951" alt="image" src="https://github.com/user-attachments/assets/74a26ab8-01dd-4f4a-8991-9d1501146cb7" />
+
+
 # Bandit × Ontos Sense
 
 Capability-state evaluation and Sense-informed motion control

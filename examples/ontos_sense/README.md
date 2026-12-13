@@ -1,188 +1,240 @@
-<img width="1918" height="951" alt="image" src="https://github.com/user-attachments/assets/74a26ab8-01dd-4f4a-8991-9d1501146cb7" />
-
-
 # Bandit × Ontos Sense
 
-Capability-state evaluation and Sense-informed motion control
-for Bandit's MuJoCo simulation.
+**Capability-state monitoring and Sense-informed motion control for Bandit's MuJoCo simulation.**
 
 ## Overview
 
-This experiment integrates the Ontos Sense Python SDK with
-Bandit's existing 24-actuator ONNX wave controller.
+Bandit is an open-source, community-built humanoid designed to develop a growing library of community-contributed robotic skills.
 
-Sense evaluates simulated telemetry against configured
-capability requirements. In a separate controller experiment,
-the resulting capability state influences motion execution.
+As that library expands, executing a skill requires more than having a trained motion policy. The robot also needs a way to evaluate whether the capabilities required for execution are currently available.
 
-The existing ONNX policy is unchanged.
+This experiment explores that direction using [Ontos Sense](https://github.com/OntosRobotics/Sense).
 
-## Implemented Tests
+We integrated the Ontos Sense Python SDK with Bandit's existing MuJoCo simulation and pretrained ONNX wave controller to:
 
-### 1. Initial-state evaluation
+- Evaluate capability availability from simulated telemetry.
+- Monitor capability states during motion execution.
+- Detect deliberately injected telemetry faults.
+- Trigger a controller-level motion hold when a monitored capability becomes unavailable.
+- Smoothly resume motion when valid telemetry returns.
 
-Script: `bandit_sense.py`
+The original ONNX wave policy and Bandit's core motion controllers remain unchanged.
 
-The standalone Bandit MJCF was loaded into MuJoCo.
-Sense evaluated numerical state validity and configured
-joint limits.
+## Experiments
 
-Recorded result:
-- Total MuJoCo joints: 25
-- Limited joints checked: 24
-- Initial capability: AVAILABLE
-- Injected observation: UNAVAILABLE
+### 1. Initial-State Capability Evaluation
 
-### 2. Live wave monitoring
+**Script:** `bandit_sense.py`
 
-Script: `scripts/test_bandit_wave_sense.py`
+Loads Bandit's MJCF model into MuJoCo and evaluates state validity and configured joint limits using Ontos Sense.
 
-Bandit's pretrained ONNX wave ran with a read-only
-Sense observer.
+**Recorded results:**
 
-Recorded result:
-- 248 Sense evaluations
-- 248 AVAILABLE
-- 0 joint-limit violations
+| Measurement | Result |
+|---|---|
+| Total MuJoCo joints | 25 |
+| Limited joints checked | 24 |
+| Initial capability state | AVAILABLE |
+| Injected fault capability state | UNAVAILABLE |
 
-The controller did not react to capability status in this test.
+This establishes the basic capability-evaluation integration without executing a motion policy.
 
-### 3. Synthetic fault and recovery
+### 2. Live Wave Monitoring
 
-Script: `scripts/test_bandit_wave_sense_fault.py`
+**Script:** `scripts/test_bandit_wave_sense.py`
 
-A synthetic 0.05 rad joint-limit violation was injected
-into Sense observations from 1.5 to 2.0 seconds.
+Runs Bandit's pretrained ONNX wave controller while a read-only Sense observer evaluates simulated joint-state telemetry.
 
-Recorded result:
-- 248 evaluations
-- 223 AVAILABLE
-- 25 UNAVAILABLE
-- AVAILABLE -> UNAVAILABLE -> AVAILABLE
+**Recorded results:**
 
-The robot controller remained unchanged.
+| Measurement | Result |
+|---|---|
+| Sense evaluations | 248 |
+| AVAILABLE | 248 |
+| UNAVAILABLE | 0 |
+| Maximum joint-limit violation | 0.0 rad |
 
-### 4. Sense-informed wave hold
+The wave controller is not influenced by Sense in this experiment.
 
-Script: `scripts/test_bandit_wave_sense_hold.py`
+### 3. Synthetic Fault Detection and Recovery
 
-The synthetic fault interval was extended to
-1.5–2.5 seconds.
+**Script:** `scripts/test_bandit_wave_sense_fault.py`
 
-The experimental controller holds arm and waist targets
-when Sense reports UNAVAILABLE and blends back to the
-running ONNX policy over 0.6 seconds after restoration.
+Introduces a synthetic 0.05 rad joint-limit violation into the telemetry supplied to Sense between 1.5 and 2.0 seconds.
 
-Recorded result:
-- 248 evaluations
-- 198 AVAILABLE
-- 50 UNAVAILABLE
-- HOLD at approximately 1.5 seconds
-- RESUMING at approximately 2.5 seconds
-- WAVE at approximately 3.1 seconds
+**Recorded results:**
 
-The pose hold was also observed in the MuJoCo viewer.
-<img width="1044" height="596" alt="image" src="https://github.com/user-attachments/assets/7cfd9767-1833-43f1-9363-e7ce82ae9854" />
+| Measurement | Result |
+|---|---|
+| Sense evaluations | 248 |
+| AVAILABLE | 223 |
+| UNAVAILABLE | 25 |
+| Fault interval | 0.5 seconds |
+
+Capability-state transitions:
+
+```text
+AVAILABLE → UNAVAILABLE → AVAILABLE
+```
+
+The injected fault affects only the telemetry observed by Sense. The MuJoCo model and wave controller are not physically disturbed or modified.
+
+### 4. Sense-Informed Motion Hold
+
+**Script:** `scripts/test_bandit_wave_sense_hold.py`
+
+Extends the synthetic telemetry fault interval to 1.5–2.5 seconds and connects Sense's evaluated capability state to an experimental motion-control response.
+
+When the capability becomes `UNAVAILABLE`, the controller holds Bandit's upper-body joint targets. When Sense reports `AVAILABLE` again, the controller smoothly blends back into the running ONNX policy over 0.6 seconds.
+
+**Recorded results:**
+
+| Measurement | Result |
+|---|---|
+| Sense evaluations | 248 |
+| AVAILABLE | 198 |
+| UNAVAILABLE | 50 |
+| Motion hold | ~1.5s |
+| Motion resumption begins | ~2.5s |
+| Return to wave control | ~3.1s |
+
+The pose hold and resumption were observed in the MuJoCo viewer.
+<img width="1047" height="607" alt="image" src="https://github.com/user-attachments/assets/f612b5de-6108-4497-bc20-5f087bddf0da" />
+
+
+### 5. Live MuJoCo Status Overlay
+
+**Scripts:**
+
+- `scripts/test_bandit_wave_sense_overlay.py`
+- `scripts/sense_hud.py`
+
+Extends the Sense-informed hold experiment with a live visual status panel inside MuJoCo.
+
+The overlay displays both the evaluated Sense capability state and the motion controller's current behavior.
+
+| Sense state | Controller mode | Behavior |
+|---|---|---|
+| AVAILABLE | WAVE | Execute pretrained ONNX wave |
+| UNAVAILABLE | HOLD | Hold upper-body joint targets |
+| AVAILABLE | RESUMING | Blend back into the wave policy |
+| AVAILABLE | WAVE | Continue normal motion |
+
+The overlay makes the relationship between capability availability and controller behavior directly visible during simulation.
+
+The overlay was verified locally. Its operation uses the same synthetic fault-injection experiment as the hold controller; it is not an additional hardware or physical fault test.
 
 ## Requirements
 
-Python 3.12 was used for this integration.
+The integration was developed and tested using Python 3.12.
 
-Install:
+Python dependencies:
+
 - MuJoCo
 - NumPy
 - ONNX Runtime
 - Ontos Sense SDK
+- Pillow (for the live visualization overlay)
 
-Ontos Sense source:
-https://github.com/OntosRobotics/Sense
+**Ontos Sense:** https://github.com/OntosRobotics/Sense
 
-Install Sense from a local checkout:
+Install Ontos Sense from a local checkout:
 
-    python -m pip install -e path/to/Sense
+```bash
+python -m pip install -e path/to/Sense
+```
 
-Install the remaining dependencies:
+Install the additional Python packages:
 
-    python -m pip install mujoco numpy onnxruntime
+```bash
+python -m pip install mujoco numpy onnxruntime Pillow
+```
+
+The experiment also requires Bandit's MJCF model and the existing pretrained ONNX wave assets included in the robotics repository.
 
 ## Running the Experiments
 
-Run commands from the repository root.
+Run the following commands from the root of `bandit-robotics/` using a Python environment with the required dependencies installed.
 
-Initial-state evaluation:
+**Initial-state capability evaluation**
 
-    python examples/ontos_sense/bandit_sense.py
+```bash
+python examples/ontos_sense/bandit_sense.py
+```
 
-Live wave monitoring:
+**Live wave monitoring**
 
-    python examples/ontos_sense/scripts/test_bandit_wave_sense.py
+```bash
+python examples/ontos_sense/scripts/test_bandit_wave_sense.py
+```
 
-Synthetic fault and recovery:
+**Synthetic fault detection**
 
-    python examples/ontos_sense/scripts/test_bandit_wave_sense_fault.py
+```bash
+python examples/ontos_sense/scripts/test_bandit_wave_sense_fault.py
+```
 
-Sense-informed hold:
+**Sense-informed motion hold**
 
-    python examples/ontos_sense/scripts/test_bandit_wave_sense_hold.py
+```bash
+python examples/ontos_sense/scripts/test_bandit_wave_sense_hold.py
+```
 
-Use a Python environment with the dependencies installed.
+**Sense-informed motion hold with live overlay (recommended)**
 
-Each wave test opens the MuJoCo viewer.
+```bash
+python examples/ontos_sense/scripts/test_bandit_wave_sense_overlay.py
+```
 
-## Results
+The wave experiments launch the MuJoCo viewer.
 
-Recorded JSON outputs are available in `results/`:
+## Recorded Results
 
-- `baseline.json`
-- `live-wave.json`
-- `fault-recovery.json`
-- `sense-informed-hold.json`
+The `results/` directory contains JSON reports from the initial verified experiments.
 
-These are recorded experimental results, not synthesized
-or expected outputs.
+| File | Description |
+|---|---|
+| `baseline.json` | Initial-state capability evaluation |
+| `live-wave.json` | Read-only monitoring during the wave |
+| `fault-recovery.json` | Synthetic telemetry fault detection |
+| `sense-informed-hold.json` | Capability-driven motion hold experiment |
+
+These files contain recorded experimental outputs, not synthetic example reports. Synthetic fault values are explicitly identified within the relevant experiments.
+<img width="1908" height="825" alt="image" src="https://github.com/user-attachments/assets/1f23e785-4c45-4e47-a3a1-c992ad07abf7" />
 
 ## Technical Scope and Limitations
 
-The motion is a supported-base gesture experiment.
-The floating base is kinematically pinned.
+This integration demonstrates capability-state monitoring and controller responses within a controlled MuJoCo simulation.
 
-The fault is a synthetic telemetry override supplied
-to Sense. No simulated mechanical failure occurs.
+Important limitations:
 
-Sense evaluates the configured `simulation.joints_valid`
-capability. This is not a general measure of skill
-correctness, dynamic balance, or physical robot safety.
+- **Pinned base:** The robot's floating base is kinematically fixed. The experiment does not demonstrate autonomous balance or unsupported standing.
+- **Synthetic telemetry fault:** The injected violation changes the observation supplied to Sense, not the robot's physical state or joint configuration.
+- **Limited capability scope:** Sense evaluates the configured `simulation.joints_valid` capability. It does not independently verify wave accuracy, dynamic stability, or general skill readiness.
+- **Controller-level hold:** The experimental controller responds to `UNAVAILABLE` by holding selected joint-position targets through its existing PD control loop. This is not a verified safe-stop mechanism.
+- **Restoration:** Resuming motion demonstrates a response to restored valid telemetry, not autonomous diagnosis or repair of a mechanical failure.
+- **Simulation only:** No physical robot safety or hardware fault-recovery claims are established.
 
-In the final experiment, an experimental controller
-responds to Sense's capability state using a joint-space
-pose hold and smooth target blending.
+## Future Work
 
-This is not a certified safe-stop or autonomous
-mechanical fault-recovery system.
+This integration provides a foundation for extending capability-state monitoring across Bandit's expanding skill library.
+
+Potential directions include:
+
+- Capability checks before skill execution.
+- Monitoring additional requirements beyond joint-limit validity.
+- Associating community-contributed skills with explicit execution requirements.
+- Connecting capability states to higher-level task scheduling and recovery logic.
+- Testing the approach on physical hardware with appropriate safety validation.
 
 ## Credits
 
-BANDIT:
+**Bandit** — Open-source community-built humanoid project  
 https://github.com/banditteam
 
-Ontos Sense:
+**Ontos Sense** — Capability evaluation framework  
 https://github.com/OntosRobotics/Sense
 
-The ONNX wave policy remains the existing RoboParty/RP1
-pretrained policy used by Bandit's reference controller.
+The ONNX wave controller uses the existing RoboParty/RP1 pretrained policy integrated into Bandit's robotics stack.
 
-See the main repository for policy provenance and
-broader robot simulation documentation.
-
-
-## Repository organization
-
-Core Bandit motion controllers remain in
-`bandit_motion/scripts/`.
-
-Ontos Sense-specific experiments are maintained separately
-in `examples/ontos_sense/scripts/`.
-
-These experiments reuse Bandit's existing robot model and
-pretrained ONNX wave assets without modifying the original
-wave or walking controllers.
+See the main repository for robot description files, motion policies, and additional simulation experiments.

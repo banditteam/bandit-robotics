@@ -16,8 +16,8 @@ import numpy as np
 import onnxruntime as ort
 
 HERE = Path(__file__).resolve()
-WORK = HERE.parents[1]
-PACK = HERE.parents[2]
+WORK = HERE.parents[3] / 'bandit_motion'
+PACK = HERE.parents[3]
 BANDIT_XML = WORK.parent / 'bandit_description' / 'mjcf' / 'bandit.xml'
 POLICY = WORK / 'assets' / 'standing' / 'policy_wave.onnx'
 MOTION = WORK / 'assets' / 'standing' / 'wave.npz'
@@ -68,13 +68,13 @@ def main():
 
     # Ontos Sense: read-only monitoring.
     import atexit
-    from sense_wave_observer import SenseWaveObserver
+    from sense_wave_observer_hold import SenseWaveObserver
 
     report_path = (
-        HERE.parents[2]
+        HERE.parents[3]
         / "examples"
         / "ontos_sense"
-        / "wave-sense-report.json"
+        / "wave-sense-hold-report.json"
     )
 
     sense_monitor = SenseWaveObserver(model, report_path)
@@ -153,6 +153,14 @@ def main():
         viewer.cam.azimuth = 135
         viewer.cam.elevation = -18
         viewer.cam.lookat[:] = [0, 0, 0.7]
+
+        # Sense-informed motion experiment.
+        # No changes to the ONNX model or original scripts.
+        frozen_pose = None
+        resume_started = None
+        last_mode = None
+        resume_duration = 0.6
+
         for step in range(total_policy_frames * SUBSTEPS):
             if not viewer.is_running():
                 break
@@ -178,10 +186,62 @@ def main():
                 # Intentionally suppress pretrained leg commands for this
                 # supported-base *gesture isolation* test only.
                 target[:12] = DEFAULT[:12]
+                policy_target = target.copy()
                 if frame % 25 == 0 and step // SUBSTEPS == frame:
                     print(f'Frame {frame:3d}/{ref_frames-1}  '
                           f't={data.time:.2f}s  '
                           f'leg_err={np.max(np.abs(data.qpos[qidx[:12]]-DEFAULT[:12])):.3f} rad')
+
+            # Rebuild commanded target from the ONNX policy.
+            target = policy_target.copy()
+            sense_state = sense_monitor.previous_status
+
+            if sense_state == "UNAVAILABLE":
+                if frozen_pose is None:
+                    frozen_pose = data.qpos[qidx].copy()
+                    resume_started = None
+
+                # Only freeze upper-body targets (waist + arms).
+                # The first 12 leg targets stay unchanged.
+                target[12:] = frozen_pose[12:]
+                mode = "HOLD"
+
+            elif frozen_pose is not None:
+                if resume_started is None:
+                    resume_started = float(data.time)
+
+                progress = np.clip(
+                    (float(data.time) - resume_started)
+                    / resume_duration,
+                    0.0,
+                    1.0,
+                )
+
+                # Smoothstep interpolation avoids an abrupt
+                # position-target change at resume.
+                alpha = progress * progress * (3.0 - 2.0 * progress)
+
+                target[12:] = (
+                    (1.0 - alpha) * frozen_pose[12:]
+                    + alpha * policy_target[12:]
+                )
+
+                mode = "RESUMING"
+
+                if progress >= 1.0:
+                    frozen_pose = None
+                    resume_started = None
+                    mode = "WAVE"
+
+            else:
+                mode = "WAVE"
+
+            if mode != last_mode:
+                print(
+                    f"[BANDIT CONTROL] t={data.time:.2f}s "
+                    f"{mode} | Sense={sense_state}"
+                )
+                last_mode = mode
 
             torques = kp * (target - data.qpos[qidx]) - kd * data.qvel[vidx]
             data.ctrl[:] = np.clip(torques,

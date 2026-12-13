@@ -35,7 +35,7 @@ Recorded result:
 
 ### 2. Live wave monitoring
 
-Script: `../../bandit_motion/scripts/test_bandit_wave_sense.py`
+Script: `scripts/test_bandit_wave_sense.py`
 
 Bandit's pretrained ONNX wave ran with a read-only
 Sense observer.
@@ -49,7 +49,7 @@ The controller did not react to capability status in this test.
 
 ### 3. Synthetic fault and recovery
 
-Script: `../../bandit_motion/scripts/test_bandit_wave_sense_fault.py`
+Script: `scripts/test_bandit_wave_sense_fault.py`
 
 A synthetic 0.05 rad joint-limit violation was injected
 into Sense observations from 1.5 to 2.0 seconds.
@@ -64,7 +64,7 @@ The robot controller remained unchanged.
 
 ### 4. Sense-informed wave hold
 
-Script: `../../bandit_motion/scripts/test_bandit_wave_sense_hold.py`
+Script: `scripts/test_bandit_wave_sense_hold.py`
 
 The synthetic fault interval was extended to
 1.5–2.5 seconds.
@@ -115,15 +115,15 @@ Initial-state evaluation:
 
 Live wave monitoring:
 
-    python bandit_motion/scripts/test_bandit_wave_sense.py
+    python examples/ontos_sense/scripts/test_bandit_wave_sense.py
 
 Synthetic fault and recovery:
 
-    python bandit_motion/scripts/test_bandit_wave_sense_fault.py
+    python examples/ontos_sense/scripts/test_bandit_wave_sense_fault.py
 
 Sense-informed hold:
 
-    python bandit_motion/scripts/test_bandit_wave_sense_hold.py
+    python examples/ontos_sense/scripts/test_bandit_wave_sense_hold.py
 
 Use a Python environment with the dependencies installed.
 
@@ -173,3 +173,16 @@ pretrained policy used by Bandit's reference controller.
 
 See the main repository for policy provenance and
 broader robot simulation documentation.
+
+
+## Repository organization
+
+Core Bandit motion controllers remain in
+`bandit_motion/scripts/`.
+
+Ontos Sense-specific experiments are maintained separately
+in `examples/ontos_sense/scripts/`.
+
+These experiments reuse Bandit's existing robot model and
+pretrained ONNX wave assets without modifying the original
+wave or walking controllers.
